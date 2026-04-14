@@ -1,8 +1,7 @@
-// Game configuration
 const config = {
     mode: 'ai',
     difficulty: 'easy',
-    scoreLimit: 11,
+    scoreLimit: 5,
     player1Color: '#00ffff',
     player2Color: '#ff00ff'
 };
@@ -35,17 +34,17 @@ let gameState = {
 const ball = {
     x: canvas.width / 2,
     y: canvas.height / 2,
-    radius: 8,
-    speedX: 5,
-    speedY: 5,
-    maxSpeed: 12,
+    radius:10,
+    speedX: 10,
+    speedY: 10,
+    maxSpeed: 30,
     trail: []
 };
 
 const paddle = {
-    width: 12,
+    width: 10,
     height: 100,
-    speed: 7
+    speed: 10
 };
 
 const player1 = {
