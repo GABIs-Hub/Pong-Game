@@ -2,8 +2,8 @@ const config = {
     mode: 'ai',
     difficulty: 'easy',
     scoreLimit: 5,
-    player1Color: '#00ffff',
-    player2Color: '#ff00ff'
+    player1Color: '#ffffff',
+    player2Color: '#31346a'
 };
 
 // Menu elements
@@ -37,14 +37,14 @@ const ball = {
     radius:10,
     speedX: 10,
     speedY: 10,
-    maxSpeed: 30,
+    maxSpeed: 40,
     trail: []
 };
 
 const paddle = {
     width: 10,
     height: 100,
-    speed: 10
+    speed: 15
 };
 
 const player1 = {
